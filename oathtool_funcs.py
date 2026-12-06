@@ -15,7 +15,6 @@ OATHTOOL_FUNCS = {
     "وثتول_تيست_وثتول_تيست_يكسيكوتيون": "oathtool.test_oathtool.test_execution",
     "وثتول_جلب_مفتاح_ارج": "oathtool.get_key_arg",
     "وثتول_جلب_مفتاح_ستدين": "oathtool.get_key_stdin",
-    "وثتول_جينيرات_سكريبت_ماك_ستاندالون_سكريبت": "oathtool.generate-script.make_standalone_script",
     "وثتول_جينيرات_وتب": "oathtool.generate_otp",
     "وثتول_حشو": "oathtool.pad",
     "وثتول_كلين": "oathtool.clean",
