@@ -24,7 +24,7 @@ pip install oathtool
 
 ## الكلمات اللي بتضيفها
 
-**12 عنصراً عربياً** (الدوال: 12، الثوابت: 0).
+**11 عنصراً عربياً** (الدوال: 11، الثوابت: 0).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -34,7 +34,6 @@ pip install oathtool
 | `وثتول_تيست_وثتول_تيست_يكسيكوتيون` | `oathtool.test_oathtool.test_execution` | دالة |
 | `وثتول_جلب_مفتاح_ارج` | `oathtool.get_key_arg` | دالة |
 | `وثتول_جلب_مفتاح_ستدين` | `oathtool.get_key_stdin` | دالة |
-| `وثتول_جينيرات_سكريبت_ماك_ستاندالون_سكريبت` | `oathtool.generate-script.make_standalone_script` | دالة |
 | `وثتول_جينيرات_وتب` | `oathtool.generate_otp` | دالة |
 | `وثتول_حشو` | `oathtool.pad` | دالة |
 | `وثتول_كلين` | `oathtool.clean` | دالة |
