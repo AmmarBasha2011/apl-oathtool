@@ -1,0 +1,20 @@
+{
+ "lib": "oathtool",
+ "top": "oathtool",
+ "roots": [
+  "oathtool"
+ ],
+ "title": "مكتبة oathtool — مكتبة oathtool للغة APL للغة APL",
+ "funcs": 11,
+ "consts": 0,
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "وثتول_جينيرات_سكريبت_ماك_ستاندالون_سكريبت",
+   "path": "oathtool.generate-script.make_standalone_script"
+  }
+ ],
+ "mods": [
+  "oathtool",
+  "oathtool.test_oathtool"
+ ]
+}
