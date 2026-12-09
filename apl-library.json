@@ -1,20 +1,20 @@
 {
-  "name": "oathtool",
-  "package": "oathtool",
-  "version": "1.0.0",
-  "title": "مكتبة oathtool — مكتبة oathtool للغة APL للغة APL",
-  "description": "مكتبة oathtool للغة APL. كلمات عربية للغة APL تلف حزمة oathtool.",
-  "entry": "oathtool_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "oathtool"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "oathtool"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-oathtool"
+ "name": "oathtool",
+ "package": "oathtool",
+ "version": "1.0.0",
+ "title": "مكتبة oathtool للغة APL",
+ "description": "مكتبة oathtool للغة APL. كلمات عربية للغة APL تلف حزمة oathtool.",
+ "entry": "oathtool_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "oathtool"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "oathtool"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-oathtool"
 }
